@@ -1,0 +1,1 @@
+{"meta":{"title":"高风险动作前快照","description":"在写文件、运行 PowerShell、改 profile/插件或写 WeKnora 数据库前自动创建可回滚快照，并把快照 ID 交给审计记录。"}}

@@ -1,0 +1,26 @@
+{
+  "name": "dsh-pre-snapshot",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Automatic pre-action snapshots for high-risk DSH tool calls: shadow Git workspace, profile configs, and WeKnora database dump.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

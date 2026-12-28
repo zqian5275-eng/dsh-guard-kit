@@ -1,0 +1,13 @@
+{
+  "name": "dsh-guard-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Safety, identity and rollback guardrails for DeepSeek Harness agents",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "check": "node --check packages/dsh-pre-snapshot/index.js && node --check packages/dsh-identity-guard/index.js && node --check packages/dsh-im-safe-mode/index.js"
+  }
+}

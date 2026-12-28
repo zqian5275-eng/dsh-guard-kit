@@ -1,0 +1,25 @@
+{
+  "name": "dsh-identity-guard",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Identity-bound authorization for DSH tools: owner full access, guest default read-only, approval for elevated actions.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Safe automatic IM mode",
+    "description": "Applies a least-privilege tool allowlist to WeChat/Feishu sessions: knowledge search, web lookup, Agnes media generation and safe file return run automatically; system and high-risk tools stay hidden."
+  }
+}
