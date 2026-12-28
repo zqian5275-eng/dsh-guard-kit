@@ -9,5 +9,10 @@
   ],
   "scripts": {
     "check": "node --check packages/dsh-pre-snapshot/index.js && node --check packages/dsh-identity-guard/index.js && node --check packages/dsh-im-safe-mode/index.js"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zqian5275-eng/dsh-guard-kit.git"
+  },
+  "homepage": "https://github.com/zqian5275-eng/dsh-guard-kit#readme"
 }
